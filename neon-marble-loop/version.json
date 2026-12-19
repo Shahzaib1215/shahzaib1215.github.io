@@ -1,8 +1,9 @@
 {
   "app": "Neon Marble Loop",
+  "subtitle": "Neon Marble Tile",
   "versionName": "1.3",
   "versionCode": 4,
-  "downloadUrl": "https://neon-marble-loop.beacon.host/",
+  "downloadUrl": "https://neon-marble-tile.beacon.host/",
   "notes": "12 levels, level unlock system aur auto-update check.",
   "createdBy": "Rehan209",
   "email": "rehantanveer209@gmail.com"
